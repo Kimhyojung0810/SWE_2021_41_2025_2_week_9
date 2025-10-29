@@ -13,9 +13,17 @@ def even_list(int_list: List[int]) -> List[int]:
     # TODO: Implement even_list
     pass
 
+# Skeleton code for sum_of_squares_of_even
 def sum_of_squares_of_even(even_int_list: List[int]) -> int:
-    return sum(n ** 2 for n in even_int_list)
-
+    """
+    Computes the sum of the squares of all even numbers in a list of integers.
+    Args:
+        even_int_list: A list of even integers
+    Returns:
+        The sum of the squares of all even numbers in the list.
+    """
+    # TODO: Implement sum_of_squares_of_even
+    pass
 
 def main():
     int_list = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
